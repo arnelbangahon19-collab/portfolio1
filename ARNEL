@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arnel B. | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f6fa;
+      color: #2f3640;
+    }
+    header {
+      background: #273c75;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: .5rem;
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    h2 {
+      border-bottom: 2px solid #273c75;
+      padding-bottom: .5rem;
+      margin-bottom: 1rem;
+    }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      background: #273c75;
+      color: white;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    a {
+      color: #e1b12c;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Arnel B.</h1>
+    <p>Virtual Assistant | Programmer (Java, Python, C++, JavaScript)</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hi, I'm Arnel! I am a tech-savvy Virtual Assistant and self-taught programmer. I enjoy working on Java, Python, C++, and JavaScript projects. I'm also experienced in admin support, data entry, and helping teams become more productive.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">✔️ Java Development</div>
+      <div class="card">✔️ Python Programming</div>
+      <div class="card">✔️ C++</div>
+      <div class="card">✔️ JavaScript</div>
+      <div class="card">✔️ Virtual Assistance</div>
+      <div class="card">✔️ Data Entry & Admin Support</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Order System POS</h3>
+        <p>A food ordering and inventory tracking system built in Java and Android, with daily reports and admin features.</p>
+      </div>
+      <div class="card">
+        <h3>ESP32 IoT Project</h3>
+        <p>Connected sensors using ESP32-C3 to monitor water levels and send data wirelessly.</p>
+      </div>
+      <div class="card">
+        <h3>VA Admin Dashboard</h3>
+        <p>A simple virtual assistant dashboard for tracking tasks, reminders, and client updates.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>📧 Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    <p>💼 LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
+    <p>🌐 GitHub: <a href="#">github.com/yourusername</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Arnel B. | Portfolio Website</p>
+  </footer>
+</body>
+</html>
